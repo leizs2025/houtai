@@ -897,7 +897,7 @@ async function submitUserData() {
         if (systemGeneratedPattern.test(rawInputPhone)) {
             // 如果是系统生成的格式，则从中提取手机号部分
             // 例如从 "6m0123456789+1" 提取 "0123456789"
-            const match = rawInputPhone.match(/\d[mqyb](\d{8,11})(\+\d+)?/);
+            const match = rawInputPhone.match(/\d[mqybk](\d{8,11})(\+\d+)?/);
             if (match) {
                 pureNumber = match[1]; // 提取手机号部分
             }
@@ -909,7 +909,7 @@ async function submitUserData() {
         if (festival === "清明节") prefix = `${yearCode}m`;
         else if (festival === "中元节") prefix = `${yearCode}y`;
         else if (festival === "不空羂索") prefix = `${yearCode}q`;
-        else if (festival === "大福金刚札基拉姆") prefix = `${yearCode}b`;
+        else if (festival === "大福金刚札基拉姆") prefix = `${yearCode}k`;
         else prefix = `${yearCode}x`;
 
         // 5. 构建用于查询的基础号码
